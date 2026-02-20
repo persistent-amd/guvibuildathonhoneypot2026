@@ -1,0 +1,14 @@
+{
+  "sessionId": "123e4567-e89b-12d3-a456-426614174000",
+  "message": {
+    "sender": "scammer",
+    "text": "URGENT: Your SBI account is blocked. Share OTP now or account will be frozen.",
+    "timestamp": "2025-02-11T10:30:00Z"
+  },
+  "conversationHistory": [],
+  "metadata": {
+    "channel": "SMS",
+    "language": "English",
+    "locale": "IN"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "deployed_url": "https://your-api-endpoint.com/honeypot",
+  "api_key": "your-api-key-here",
+  "github_url": "https://github.com/username/honeypot-api"
+}
